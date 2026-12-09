@@ -68,3 +68,5 @@ button.g,.btn.g{border-radius:4px}
 .lwm b{color:var(--text)!important;font-style:italic;transform:skewX(-10deg);display:inline-block;text-shadow:3px 0 0 var(--n-lime)!important}
 :root[data-theme="light"] .lwm b{text-shadow:3px 0 0 var(--n-org)!important}
 .lhead img{filter:none}
+.gccov.scene .gcwm{bottom:14px;inset-inline-start:0;padding:2px 14px 4px 18px;background:var(--n-blk);color:#fff;clip-path:polygon(0 0,100% 0,calc(100% - 12px) 100%,0 100%);text-shadow:none;border-bottom:4px solid var(--n-lime);transform:none}
+.gc.gfeat .gccov.scene .gcwm{font-size:2.4rem}
