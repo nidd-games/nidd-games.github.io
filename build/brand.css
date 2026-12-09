@@ -70,3 +70,5 @@ button.g,.btn.g{border-radius:4px}
 .lhead img{filter:none}
 .gccov.scene .gcwm{bottom:14px;inset-inline-start:0;padding:2px 14px 4px 18px;background:var(--n-blk);color:#fff;clip-path:polygon(0 0,100% 0,calc(100% - 12px) 100%,0 100%);text-shadow:none;border-bottom:4px solid var(--n-lime);transform:none}
 .gc.gfeat .gccov.scene .gcwm{font-size:2.4rem}
+.gban{border-radius:0;clip-path:polygon(0 0,100% 0,100% calc(100% - 18px),calc(100% - 18px) 100%,0 100%);border-inline-start:5px solid var(--n-lime)}
+.gban .gcwm{bottom:12px;padding:2px 14px 4px 18px;background:var(--n-blk);color:#fff;clip-path:polygon(0 0,100% 0,calc(100% - 12px) 100%,0 100%);border-bottom:4px solid var(--n-lime);font-style:italic;font-size:1.8rem}
