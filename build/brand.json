@@ -80,5 +80,10 @@
  "manifest": {
   "name": "ندّ",
   "short_name": "ندّ"
- }
+ },
+ "scheme": "dark",
+ "tagline": "فريقك ضد الكل",
+ "heroKick": "⚡ الحلبة مفتوحة",
+ "hero1": "مين ندّك",
+ "hero2": "الليلة؟"
 }
