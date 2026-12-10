@@ -72,3 +72,9 @@ button.g,.btn.g{border-radius:4px}
 .gc.gfeat .gccov.scene .gcwm{font-size:2.4rem}
 .gban{border-radius:0;clip-path:polygon(0 0,100% 0,100% calc(100% - 18px),calc(100% - 18px) 100%,0 100%);border-inline-start:5px solid var(--n-lime)}
 .gban .gcwm{bottom:12px;padding:2px 14px 4px 18px;background:var(--n-blk);color:#fff;clip-path:polygon(0 0,100% 0,calc(100% - 12px) 100%,0 100%);border-bottom:4px solid var(--n-lime);font-style:italic;font-size:1.8rem}
+:root{--pn:#0b0c0d;--pn2:#1c2024;--pnt:#f4f6f0;--pnk:#c8ff2e}
+.cover,.fdrow .cv{border-radius:0!important;clip-path:polygon(0 0,100% 0,100% 100%,14px 100%,0 calc(100% - 14px));border-inline-end:4px solid var(--n-lime)}
+.cvn,.fdrow .no,.clue .cn{border-radius:0!important;clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%)}
+.cvt b{font-style:italic}
+.cvp{border-radius:0;clip-path:polygon(6px 0,100% 0,calc(100% - 6px) 100%,0 100%);border:0;background:var(--n-org);color:#fff}
+.item,.fdrow,.clue{border-radius:0}
