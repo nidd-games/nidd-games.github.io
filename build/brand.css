@@ -78,3 +78,17 @@ button.g,.btn.g{border-radius:4px}
 .cvt b{font-style:italic}
 .cvp{border-radius:0;clip-path:polygon(6px 0,100% 0,calc(100% - 6px) 100%,0 100%);border:0;background:var(--n-org);color:#fff}
 .item,.fdrow,.clue{border-radius:0}
+
+/* الألعاب الجديدة: زوايا الحلبة المائلة */
+.lccard,.lcleg .lccard{border-radius:0;clip-path:polygon(0 0,100% 0,100% 100%,10px 100%,0 calc(100% - 10px));border-inline-end:3px solid var(--n-lime)!important}
+.lccard.o{border-inline-end:0!important}
+.sctile,.mmcell{border-radius:0;clip-path:polygon(0 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%)}
+.sctile{font-style:italic}
+.crs,.cracc,.crscene{border-radius:0}
+.crs{clip-path:polygon(0 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%)}
+.crs .crl.cvn{border-radius:0;clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%)}
+.crspot{border-radius:0;clip-path:polygon(6px 0,100% 0,calc(100% - 6px) 100%,0 100%);padding-inline:12px}
+.crsn{border-radius:0;clip-path:polygon(6px 0,100% 0,calc(100% - 6px) 100%,0 100%);background:var(--n-blk);color:var(--n-lime);padding-inline:14px}
+.crscene{border-inline-start:5px solid var(--n-lime)}
+.crtt{font-style:italic}
+.lcteam{border-radius:0!important;clip-path:polygon(6px 0,100% 0,calc(100% - 6px) 100%,0 100%)}
