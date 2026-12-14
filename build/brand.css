@@ -107,7 +107,8 @@ button.g,.btn.g{border-radius:4px}
 .kopts button.kopt:active{transform:translateY(2px) skewX(-2deg);box-shadow:none!important}
 .kopts .kopt.ok{outline:none;transform:scale(1.03);background:var(--n-lime)!important;color:#0b0c0d!important;border-color:var(--n-lime)!important;box-shadow:none!important}
 .kopts .kopt.ok .ksh{color:var(--n-lime)}.kopts .kopt.ok .ksh::before{background:#0b0c0d}
-.kopts .kopt.ok::after{border-radius:0;background:#0b0c0d;color:var(--n-lime);clip-path:polygon(5px 0,100% 0,calc(100% - 5px) 100%,0 100%)}
+.kopts .kopt.ok::after{content:none}
+.kopts .kopt.ok .ktx{padding-inline-end:0}
 .kopts .kopt.no{opacity:.28;filter:grayscale(.6)}
 .kopts .kopt .kd{background:#0b0c0d;color:var(--n-lime);border-radius:0}
 .kopts .kopt.ok .kd{background:#0b0c0d}
