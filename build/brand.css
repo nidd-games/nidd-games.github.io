@@ -94,7 +94,7 @@ button.g,.btn.g{border-radius:4px}
 .lcteam{border-radius:0!important;clip-path:polygon(6px 0,100% 0,calc(100% - 6px) 100%,0 100%)}
 .l3mode button{border-radius:0!important;clip-path:polygon(8px 0,100% 0,calc(100% - 8px) 100%,0 100%)}
 .l3mode button.on{background:var(--n-lime)!important;color:var(--n-blk)!important;border-color:var(--n-lime)!important;box-shadow:none!important}
-.svchip,.svbar span,.bmstrip span{border-radius:0!important;clip-path:polygon(6px 0,100% 0,calc(100% - 6px) 100%,0 100%)}
+.svchip,.svbar>span,.bmstrip>span{border-radius:0!important;clip-path:polygon(6px 0,100% 0,calc(100% - 6px) 100%,0 100%)}
 .svteam,.bmto button,.svmsg{border-radius:0!important}
 /* خانات الإجابات بهوية ندّ: الحلبة المائلة */
 :root{--k1:#c8ff2e;--k2:#ff5a1f;--k3:#2cc9d0;--k4:#fbc52b;--kt1:#0b0c0d;--kt2:#0b0c0d;--kt3:#0b0c0d;--kt4:#0b0c0d}
