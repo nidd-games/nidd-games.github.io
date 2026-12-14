@@ -96,3 +96,18 @@ button.g,.btn.g{border-radius:4px}
 .l3mode button.on{background:var(--n-lime)!important;color:var(--n-blk)!important;border-color:var(--n-lime)!important;box-shadow:none!important}
 .svchip,.svbar span,.bmstrip span{border-radius:0!important;clip-path:polygon(6px 0,100% 0,calc(100% - 6px) 100%,0 100%)}
 .svteam,.bmto button,.svmsg{border-radius:0!important}
+/* خانات الإجابات بهوية ندّ: الحلبة المائلة */
+:root{--k1:#c8ff2e;--k2:#ff5a1f;--k3:#2cc9d0;--k4:#fbc52b;--kt1:#0b0c0d;--kt2:#0b0c0d;--kt3:#0b0c0d;--kt4:#0b0c0d}
+.kopts .kopt{border-radius:0!important;padding:16px 14px!important;color:var(--text)!important;background:linear-gradient(100deg,color-mix(in srgb,var(--kc) 14%,var(--card)),var(--card) 60%)!important;border:1px solid color-mix(in srgb,var(--kc) 35%,transparent)!important;border-inline-start:6px solid var(--kc)!important;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,14px 100%,0 calc(100% - 14px));box-shadow:none!important;transition:transform .12s,background .2s,opacity .3s}
+.kopts .kopt::before{content:none}
+.kopts .kopt .ksh{width:40px;height:34px;font-style:italic;font-size:1.35rem!important;color:#0b0c0d}
+.kopts .kopt .ksh::before{inset:0;border-radius:0;transform:none;background:var(--kc);clip-path:polygon(8px 0,100% 0,calc(100% - 8px) 100%,0 100%);box-shadow:none}
+.kopts .kopt .ktx{text-shadow:none}
+.kopts button.kopt:hover{background:linear-gradient(100deg,color-mix(in srgb,var(--kc) 26%,var(--card)),var(--card) 70%)!important}
+.kopts button.kopt:active{transform:translateY(2px) skewX(-2deg);box-shadow:none!important}
+.kopts .kopt.ok{outline:none;transform:scale(1.03);background:var(--n-lime)!important;color:#0b0c0d!important;border-color:var(--n-lime)!important;box-shadow:none!important}
+.kopts .kopt.ok .ksh{color:var(--n-lime)}.kopts .kopt.ok .ksh::before{background:#0b0c0d}
+.kopts .kopt.ok::after{border-radius:0;background:#0b0c0d;color:var(--n-lime);clip-path:polygon(5px 0,100% 0,calc(100% - 5px) 100%,0 100%)}
+.kopts .kopt.no{opacity:.28;filter:grayscale(.6)}
+.kopts .kopt .kd{background:#0b0c0d;color:var(--n-lime);border-radius:0}
+.kopts .kopt.ok .kd{background:#0b0c0d}
