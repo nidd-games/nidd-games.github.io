@@ -1,5 +1,5 @@
 /* يخزن الموقع عشان يفتح بدون إنترنت */
-var C="nidd-4dd4a10fd6";
+var C="nidd-1422c38016";
 var CORE=["./","./index.html","./manifest.json","./icon-192.png","./icon-512.png","./quran.json","https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"];
 self.addEventListener("install",function(e){e.waitUntil(caches.open(C).then(function(c){return Promise.all(CORE.map(function(u){return c.add(u).catch(function(){});}));}).then(function(){return self.skipWaiting();}));});
 self.addEventListener("activate",function(e){e.waitUntil(caches.keys().then(function(ks){return Promise.all(ks.filter(function(k){return k!==C;}).map(function(k){return caches.delete(k);}));}).then(function(){return self.clients.claim();}));});
