@@ -61,7 +61,7 @@ body{background-image:repeating-linear-gradient(-60deg,rgba(255,255,255,.018) 0 
 .bnav{background:#000!important;border:none!important;border-top:3px solid var(--n-lime)!important;border-radius:0!important}
 .bnav button{color:rgba(244,246,240,.6)!important}
 .bnav button.on{color:var(--n-lime)!important}
-.bnav .bmid,.bnav .bmid:hover{background:var(--n-lime)!important;color:var(--n-blk)!important;border-radius:0!important;clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%);margin-top:-10px;box-shadow:none!important}
+.bnav .bmid,.bnav .bmid:hover{background:var(--n-lime)!important;color:var(--n-blk)!important;border-radius:0!important;clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%);margin-top:-18px;width:64px;height:64px;box-shadow:none!important}
 /* عام */
 .card{border-radius:4px}
 button.g,.btn.g{border-radius:4px}
@@ -92,3 +92,7 @@ button.g,.btn.g{border-radius:4px}
 .crscene{border-inline-start:5px solid var(--n-lime)}
 .crtt{font-style:italic}
 .lcteam{border-radius:0!important;clip-path:polygon(6px 0,100% 0,calc(100% - 6px) 100%,0 100%)}
+.l3mode button{border-radius:0!important;clip-path:polygon(8px 0,100% 0,calc(100% - 8px) 100%,0 100%)}
+.l3mode button.on{background:var(--n-lime)!important;color:var(--n-blk)!important;border-color:var(--n-lime)!important;box-shadow:none!important}
+.svchip,.svbar span,.bmstrip span{border-radius:0!important;clip-path:polygon(6px 0,100% 0,calc(100% - 6px) 100%,0 100%)}
+.svteam,.bmto button,.svmsg{border-radius:0!important}
