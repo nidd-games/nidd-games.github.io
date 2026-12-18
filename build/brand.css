@@ -112,3 +112,33 @@ button.g,.btn.g{border-radius:4px}
 .kopts .kopt.no{opacity:.28;filter:grayscale(.6)}
 .kopts .kopt .kd{background:#0b0c0d;color:var(--n-lime);border-radius:0}
 .kopts .kopt.ok .kd{background:#0b0c0d}
+
+/* ===== شاشات اللاعب على الجوال: الحلبة ===== */
+.pv .bar{background:#000;color:var(--n-wht);border-radius:0;border-inline-start:5px solid var(--n-lime);padding:8px 12px;margin-bottom:18px;clip-path:polygon(0 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%)}
+.pv .bar b{color:var(--n-lime);font-style:italic;transform:skewX(-10deg);display:inline-block}
+.pv .bar .pill{background:var(--n-lime);color:#000;border:none;border-radius:0;font-family:ui-monospace,Menlo,monospace;font-weight:900;clip-path:polygon(6px 0,100% 0,calc(100% - 6px) 100%,0 100%);padding-inline:12px}
+.pv .bar button.sm{background:transparent;color:var(--n-wht);border:1px solid rgba(255,255,255,.35);border-radius:0}
+.pv .pvh{font-style:italic;transform:skewX(-8deg);color:var(--text);text-shadow:3px 3px 0 var(--n-org);margin:6px 0 4px}
+.pv .pvh::after{content:"";display:block;width:140px;height:5px;margin:8px auto 0;background:linear-gradient(90deg,var(--n-org) 0 25%,var(--n-lime) 25%)}
+.pv .pvhi{margin-bottom:14px}.pv .pvhi a{color:var(--pri);font-weight:800}
+.pv button.g.pickb,.pv button.g.pickb:not(:disabled):hover{position:relative;justify-content:flex-start;padding:15px 18px;padding-inline-start:34px;margin-bottom:12px;background:var(--card);color:var(--text);border:1px solid var(--line2);border-radius:0;box-shadow:none;filter:none;font-style:italic;font-weight:900;clip-path:polygon(12px 0,100% 0,calc(100% - 12px) 100%,0 100%)}
+.pv button.g.pickb::before{content:"";position:absolute;inset-block:0;inset-inline-start:12px;width:11px;background:var(--tc);transform:skewX(-14deg)}
+.pv button.g.pickb::after{content:"VS";margin-inline-start:auto;font-size:.85rem;font-weight:900;letter-spacing:1px;color:var(--n-lime);font-family:ui-monospace,Menlo,monospace}
+:root[data-theme="light"] .pv button.g.pickb::after{color:var(--n-org)}
+.pv button.g.pickb .pkn{text-align:start}
+.pv button.g.pickb:active{background:var(--n-lime);color:#000;border-color:var(--n-lime)}
+.pv .pvname,.pv .pvwait,.pv .pvme{position:relative;border-radius:0;border:1px solid var(--line2);border-top:5px solid var(--n-lime);clip-path:polygon(0 0,100% 0,100% calc(100% - 20px),calc(100% - 20px) 100%,0 100%)}
+.pv .pvme{border-top-color:var(--tc)}
+.pv .pvname h2,.pv .pvwait h2{font-style:italic;transform:skewX(-6deg)}
+.pv .pvname input{border-radius:0;border:1px solid var(--line2)}
+.pv .card{border-radius:0}
+.pv .buzz{border:5px solid #000;background:radial-gradient(circle at 50% 36%,#ecff9e,var(--n-lime) 55%,#8fc010);color:#000;box-shadow:0 0 0 5px var(--n-org),0 0 55px -4px var(--n-lime)}
+.pv .buzz:active{transform:scale(.96)}
+.pv .buzz.off{background:var(--card2);color:var(--muted);border:3px dashed var(--line2);box-shadow:none}
+.pv .buzz.done{background:radial-gradient(circle at 50% 36%,#ffb08f,var(--n-org) 60%);color:#000;box-shadow:0 0 0 5px var(--n-lime),0 0 50px -6px var(--n-org)}
+.pv .pvsh{font-style:italic;transform:skewX(-8deg);transform-origin:right}
+.pv .pvsh::after{content:"";display:block;height:4px;width:60%;margin-top:2px;background:linear-gradient(90deg,var(--n-org) 0 20%,var(--n-lime) 20%)}
+.pv .sc{border:1px solid var(--line);border-inline-start:10px solid var(--c);border-radius:0;backdrop-filter:none;-webkit-backdrop-filter:none;background:var(--card)}
+.pv .sc .v{color:var(--n-lime);font-family:ui-monospace,Menlo,monospace}
+:root[data-theme="light"] .pv .sc .v{color:var(--n-org)}
+.pv .kres{border-top:5px solid var(--n-lime)}.pv .kres.no{border-top-color:var(--n-org)}
