@@ -163,3 +163,21 @@ button.g,.btn.g{border-radius:4px}
 .wide .sjx .sjteam.turn{outline:0;background:var(--c);color:var(--ci);--ct:var(--ci);--text:var(--ci);box-shadow:none}
 .wide .sjx .sjteam.turn .hp{background:rgba(0,0,0,.16);color:var(--ci);border-color:currentColor}
 }
+
+/* السؤال على المسرح: ركن الفريق المائل */
+.sjx .sjq{background:var(--card);border:0;border-inline-start:6px solid var(--tc);border-radius:0;backdrop-filter:none;-webkit-backdrop-filter:none}
+.sjx .sjans{border-radius:0;background:var(--n-lime);color:var(--n-blk);box-shadow:none;clip-path:polygon(16px 0,100% 0,calc(100% - 16px) 100%,0 100%)}
+@media (min-width:900px) and (min-height:560px){
+.wide .ask .sjstage{flex-direction:row;overflow:hidden;background:var(--card);--sl:clamp(70px,8vw,140px)}
+.wide .ask .sjwho{position:relative;z-index:1;width:clamp(250px,27vw,500px);flex:none;flex-direction:column;flex-wrap:nowrap;justify-content:center;gap:6px;text-align:center;padding:14px 14px 14px var(--sl);color:var(--tci);background:var(--tc);clip-path:polygon(var(--sl) 0,100% 0,100% 100%,0 100%);--text:var(--tci);--rc:var(--tci);--rt:color-mix(in srgb,var(--tci) 22%,transparent);--rx:var(--tci);--rh:var(--tci)}
+.wide .ask.ph-steal .sjwho{background:var(--n-lime);--tci:#0b0c0d}
+.wide .ask .sjwho b{font-size:clamp(2rem,3.4vw,4rem);line-height:1.1;overflow-wrap:anywhere}
+.wide .ask .sjwho .ic{width:3em;height:3em}
+.wide .ask .sjring{order:-1;margin-bottom:12px}
+.wide .ask .sjstage::before{content:"";position:absolute;inset-block:0;inset-inline-start:0;width:calc(clamp(250px,27vw,500px) + 16px);background:var(--n-lime);clip-path:polygon(var(--sl) 0,100% 0,100% 100%,0 100%)}
+.wide .ask.ph-steal .sjstage::before{background:var(--n-org)}
+.wide .ask .sjq{border:0;align-items:flex-start;text-align:right;padding:24px clamp(20px,3vw,50px) 24px clamp(24px,4vw,70px);background:none;box-shadow:none}
+.wide .ask .sjmeta .chip{border-radius:0;border:0;background:var(--card2);clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%)}
+.wide .ask .sjmeta .chip+.chip{background:var(--n-lime)!important;color:var(--n-blk)}
+}
+@media (min-width:900px) and (min-height:560px){.wide .ask .sjq:has(>.qimg){justify-items:start}}
