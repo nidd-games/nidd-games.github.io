@@ -196,3 +196,19 @@ button.g,.btn.g{border-radius:4px}
 :root[data-theme="light"] .sjacts>.aw i{color:var(--n-blk)}
 @media (hover:hover){.sjacts>.aw:not(:disabled):hover{background:color-mix(in srgb,var(--c) 30%,var(--card2))}}
 @media (min-width:900px) and (min-height:560px){.wide .ask .sjacts>.aw{padding-block:4px 10px}}
+
+/* لحظة الفوز: منصة الحلبة تحت الأضواء */
+.wstage{color:var(--n-wht);border-radius:0;border-bottom:clamp(10px,2vh,22px) solid var(--n-lime);padding-bottom:0!important;background:conic-gradient(from 180deg at 50% -12%,transparent -9deg,rgba(200,255,46,.16) -9deg 9deg,transparent 9deg),conic-gradient(from 155deg at 12% -12%,transparent -7deg,rgba(200,255,46,.1) -7deg 7deg,transparent 7deg),conic-gradient(from 205deg at 88% -12%,transparent -7deg,rgba(200,255,46,.1) -7deg 7deg,transparent 7deg),repeating-linear-gradient(-60deg,rgba(255,255,255,.03) 0 2px,transparent 2px 22px),#0b0c0d}
+.whead span{color:var(--n-lime)}
+.whead h1{font-style:italic;color:var(--n-wht);text-shadow:4px 4px 0 var(--n-org)}
+.wcol{position:relative}
+.wblk{width:100%;height:calc(100%*var(--p));min-height:clamp(150px,24vh,250px);display:flex;flex-direction:column;align-items:center;padding-top:clamp(14px,2.4vh,30px);gap:6px;background:linear-gradient(var(--c),var(--c)) top/100% clamp(9px,1.6vh,18px) no-repeat,linear-gradient(90deg,transparent 88%,rgba(0,0,0,.4) 88%),#262a2f}
+.wcol.r1 .wblk{background:linear-gradient(var(--n-lime),var(--n-lime)) top/100% clamp(12px,2vh,24px) no-repeat,linear-gradient(90deg,transparent 88%,rgba(0,0,0,.4) 88%),#36421a}
+.wblk em{font-family:Lalezar,Readex Pro,sans-serif;font-style:italic;font-size:clamp(1.2rem,2.2vw,2.4rem);line-height:1;color:rgba(255,255,255,.55);margin-top:6px}
+.wcol.r1 .wblk em{color:var(--n-lime)}
+.wblk .ic{width:clamp(30px,4.4vw,76px);height:clamp(30px,4.4vw,76px);margin:0}
+.wcol.r1 .wblk .ic{width:clamp(40px,6vw,104px);height:clamp(40px,6vw,104px)}
+.wlab{position:absolute;inset:auto 0 10px;padding:0 12% 0 2px}
+.wcol.r1 .wlab i{color:var(--n-lime)}
+.n6 .wblk em,.n7 .wblk em,.n8 .wblk em{display:none}
+.n6 .wcol:not(.r1) .wlab b,.n7 .wcol:not(.r1) .wlab b,.n8 .wcol:not(.r1) .wlab b{font-size:clamp(.8rem,1.15vw,1.2rem)}
