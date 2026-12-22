@@ -1,10 +1,11 @@
 {
  "id": "nidd",
+ "look": "tent",
  "name": "ندّ",
  "sub": "ألعاب ومسابقات للجلسات، فريقك ضد الكل",
  "feud": "ندّ فيود",
  "lock": false,
- "emoji": "⚡",
+ "emoji": "🏕️",
  "kc": [
   [
    "#d62828",
@@ -81,9 +82,10 @@
   "name": "ندّ",
   "short_name": "ندّ"
  },
- "scheme": "dark",
+ "cssFrom": "watad",
+ "scheme": "light",
  "tagline": "فريقك ضد الكل",
- "heroKick": "⚡ الحلبة مفتوحة",
+ "heroKick": "🏕️ من المجلس للمخيّم",
  "hero1": "مين ندّك",
  "hero2": "الليلة؟",
  "fb": "https://nidd-games-default-rtdb.europe-west1.firebasedatabase.app",
