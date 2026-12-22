@@ -142,3 +142,24 @@ button.g,.btn.g{border-radius:4px}
 .pv .sc .v{color:var(--n-lime);font-family:ui-monospace,Menlo,monospace}
 :root[data-theme="light"] .pv .sc .v{color:var(--n-org)}
 .pv .kres{border-top:5px solid var(--n-lime)}.pv .kres.no{border-top-color:var(--n-org)}
+
+/* لوحة سين جيم: مسارات الحلبة */
+.sjx .sjcol{background:var(--card);border:0;border-top:5px solid var(--n-lime);border-radius:0;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+:root[data-theme="light"] .sjx .sjcol{border-top-color:var(--n-blk)}
+.sjx .sjcol:nth-child(even),:root[data-theme="light"] .sjx .sjcol:nth-child(even){border-top-color:var(--n-org)}
+.sjx .sjhead{background:none;color:var(--text);border:0}
+.sjx .sjcell:not(.done){border:0;border-radius:0;color:var(--text);background:var(--card2);clip-path:polygon(9% 0,100% 0,91% 100%,0 100%)}
+.sjx .sjcell.l1:not(.done){background:#3b4a16;color:#dcff80}
+.sjx .sjcell.l2:not(.done){background:var(--n-lime);color:var(--n-blk)}
+:root[data-theme="light"] .sjx .sjcell.l1:not(.done){background:#dff29b;color:var(--n-blk)}
+.sjx .sjcell.done{background:rgba(0,0,0,.22);border:0;border-radius:0}
+:root[data-theme="light"] .sjx .sjcell.done{background:rgba(0,0,0,.05)}
+@media (hover:hover){.sjx .sjcell:not(.done):not(:disabled):hover{filter:brightness(1.18)}}
+@media (min-width:900px) and (min-height:560px){
+.wide .sjx .sjhead{font-style:italic}
+.wide .sjx .ca.hd.im{height:clamp(76px,17vh,180px);clip-path:polygon(0 0,100% 0,100% 80%,0 100%);margin-bottom:2px}
+.wide .sjx .sjteam{background:var(--card2);border:0;border-bottom:6px solid var(--c);border-radius:0;clip-path:polygon(14px 0,100% 0,calc(100% - 14px) 100%,0 100%);padding-inline:24px;box-shadow:none}
+.wide .sjx.many .sjteam{padding-inline:15px 12px;clip-path:polygon(8px 0,100% 0,calc(100% - 8px) 100%,0 100%)}
+.wide .sjx .sjteam.turn{outline:0;background:var(--c);color:var(--ci);--ct:var(--ci);--text:var(--ci);box-shadow:none}
+.wide .sjx .sjteam.turn .hp{background:rgba(0,0,0,.16);color:var(--ci);border-color:currentColor}
+}
