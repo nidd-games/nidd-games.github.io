@@ -181,3 +181,18 @@ button.g,.btn.g{border-radius:4px}
 .wide .ask .sjmeta .chip+.chip{background:var(--n-lime)!important;color:var(--n-blk)}
 }
 @media (min-width:900px) and (min-height:560px){.wide .ask .sjq:has(>.qimg){justify-items:start}}
+
+/* النقاط: شرطات القوة تزيد مع القيمة */
+.sjx .sjcell:not(.done){padding-bottom:18px;background:linear-gradient(160deg,color-mix(in srgb,var(--card2) 80%,#fff),var(--card2));--po:var(--n-lime);--pf:rgba(255,255,255,.14)}
+:root[data-theme="light"] .sjx .sjcell:not(.done){--po:var(--n-blk);--pf:rgba(0,0,0,.14)}
+.sjx .sjcell.l1:not(.done){background:linear-gradient(160deg,#4f641b,#2f3b11)}
+:root[data-theme="light"] .sjx .sjcell.l1:not(.done){background:linear-gradient(160deg,#e9f9b0,#d3ec80)}
+.sjx .sjcell.l2:not(.done){background:linear-gradient(160deg,#dcff6e,#b4ec12);--po:var(--n-blk)}
+.sjx .sjcell:not(.done)::after{content:"";inset:auto 24% 14%;height:clamp(5px,.65vw,11px);opacity:1;transform:skewX(-20deg);background:linear-gradient(90deg,var(--po) 0 28%,transparent 28% 36%,var(--p2,var(--pf)) 36% 64%,transparent 64% 72%,var(--p3,var(--pf)) 72%)}
+.sjx .sjcell.l1:not(.done),.sjx .sjcell.l2:not(.done){--p2:var(--po)}.sjx .sjcell.l2:not(.done){--p3:var(--po)}
+.wide .sjx .sjcell:not(.done){padding-bottom:clamp(14px,2.4vh,30px)}
+.sjacts>.aw{border:0;border-radius:0;background:linear-gradient(160deg,color-mix(in srgb,var(--card2) 80%,#fff),var(--card2));clip-path:polygon(12px 0,100% 0,calc(100% - 12px) 100%,0 100%);box-shadow:inset 0 -7px 0 var(--c);padding:10px 24px 16px}
+.sjacts>.aw i{color:var(--n-lime);font-size:2.1rem}
+:root[data-theme="light"] .sjacts>.aw i{color:var(--n-blk)}
+@media (hover:hover){.sjacts>.aw:not(:disabled):hover{background:color-mix(in srgb,var(--c) 30%,var(--card2))}}
+@media (min-width:900px) and (min-height:560px){.wide .ask .sjacts>.aw{padding-block:4px 10px}}
